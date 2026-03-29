@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SubTrack 📊
 
-## Getting Started
+SubTrack, kullanıcıların dijital aboneliklerini (Netflix, Spotify, yazılım lisansları vb.) ve günlük kişisel harcamalarını tek bir ekrandan kolayca yönetmesini sağlayan modern bir kişisel finans ve takip panelidir (dashboard).
 
-First, run the development server:
+## 🎯 Projenin Amacı
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Günümüzde artan dijital abonelikler ve plansız harcamalar, bütçe kontrolünü zorlaştırmaktadır. SubTrack'in temel amacı;
+- Kullanıcıların nereye, ne kadar harcadığını görsel grafiklerle açıkça görmesini sağlamak,
+- Unutulan veya kullanılmayan aboneliklerin tespit edilerek iptal edilmesine (tasarruf edilmesine) yardımcı olmak,
+- Aylık toplam giderleri kategoriler bazında ayırarak finansal farkındalığı artırmaktır.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## ✨ Temel Özellikler
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Gelişmiş Gösterge Paneli (Dashboard):** Harcamaların ve aboneliklerin tek bakışta analiz edilebildiği, özet istatistik kartları.
+- **Grafiksel Analiz:** Recharts ile oluşturulmuş, kategori bazlı pasta (pie) ve çubuk (bar) grafikleri ile bütçe analizi.
+- **Abonelik Yönetimi:** Yenilenme tarihleri ve ücretleriyle birlikte aktif aboneliklerin takibi.
+- **Harcama Takibi:** Günlük giderlerin kategorize edilerek sisteme işlenmesi.
+- **Güvenli Kimlik Doğrulama:** Supabase altyapısıyla şifreli ve güvenli üye girişi / kayıt olma sistemi.
+- **Çoklu Para Birimi (Döviz) Desteği:** Kullanıcıların TL, Dolar, Euro gibi farklı kurlarda harcamalarını izleyebilmesi.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🛠️ Kullanılan Teknolojiler ve Teknik Özellikler
 
-## Learn More
+Bu proje, modern web geliştirme standartlarına uygun olarak en güncel teknolojilerle inşa edilmiştir:
 
-To learn more about Next.js, take a look at the following resources:
+- **[Next.js 14 (App Router)](https://nextjs.org/):** Projenin temel iskeleti. Sunucu taraflı render (SSR) ve hızlı sayfa geçişleri için kullanıldı.
+- **[Supabase](https://supabase.com/):** Arka uç (Backend) servisi olarak tercih edildi. PostgreSQL veritabanı mimarisi ve güvenli Auth (Kimlik doğrulama) işlemleri için kullanıldı.
+- **[Tailwind CSS](https://tailwindcss.com/):** Modern, esnek ve tamamen duyarlı (responsive - mobil uyumlu) kullanıcı arayüzü tasarımı için kullanıldı.
+- **[Shadcn UI](https://ui.shadcn.com/) & Radix UI:** Uygulamaya premium bir görünüm kazandıran, erişilebilir (accessible) ve özelleştirilebilir arayüz bileşenleri (modallar, butonlar, formlar).
+- **[Recharts](https://recharts.org/):** Finansal verilerin grafiklere dönüştürülüp görselleştirilmesi işlemi için entegre edildi.
+- **[React Hook Form](https://react-hook-form.com/) & [Zod](https://zod.dev/):** Kullanıcıdan alınan verilerin (yeni harcama ekleme, giriş yapma vb.) anında doğrulanması (validation) ve hata yönetimi için kullanıldı.
+- **[Lucide React](https://lucide.dev/):** Uygulama genelindeki modern ve minimalist ikonlar için kullanıldı.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🚀 Kurulum ve Çalıştırma
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Projeyi kendi bilgisayarınızda çalıştırmak için aşağıdaki adımları izleyebilirsiniz:
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. **Projeyi klonlayın:**
+   ```bash
+   git clone https://github.com/can4622/subtrack-dashboard.git
+   cd subtrack-dashboard
