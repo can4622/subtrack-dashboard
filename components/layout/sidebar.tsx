@@ -1,5 +1,5 @@
 import Link from "next/link"
-import { Home, List, Receipt, Settings } from "lucide-react"
+import { Home, List, Receipt } from "lucide-react"
 
 export function Sidebar() {
   return (
